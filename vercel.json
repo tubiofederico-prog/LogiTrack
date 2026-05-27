@@ -1,5 +1,8 @@
 {
-  "buildCommand": "npm install --legacy-peer-deps && npm run build",
-  "installCommand": "npm install --legacy-peer-deps",
-  "nodeVersion": "18.x"
+  "buildCommand": "npm run build",
+  "installCommand": "npm install --legacy-peer-deps --no-audit --no-fund",
+  "nodeVersion": "18.x",
+  "env": {
+    "NODE_OPTIONS": "--max-old-space-size=3072"
+  }
 }
