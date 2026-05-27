@@ -1,0 +1,17 @@
+node_modules/
+.next/
+out/
+.env.local
+.env.*.local
+*.log
+.DS_Store
+*.pem
+dist/
+build/
+.env
+.vercel
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
